@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head><title>Upload Sheet Music</title></head>
+  <body>
+    <h1>Upload a Sheet Music File</h1>
+    <form method="post" enctype="multipart/form-data">
+      <input type="file" name="file">
+      <input type="submit" value="Upload">
+    </form>
+    <br>
+    <form action="/clear" method="get">
+      <button type="submit">Clear Uploads & Outputs</button>
+    </form>
+  </body>
+</html>
